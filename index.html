@@ -38,16 +38,12 @@ nav{display:flex;gap:28px;font-size:16px}
 section{padding-block:clamp(44px,6vw,76px)}
 section+section{border-top:1px solid var(--line)}
 
-.hero .in{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:40px 72px;align-items:end}
-.lead{font-size:clamp(20px,2.1vw,24px);line-height:1.45;margin-top:24px;max-width:29em;text-wrap:pretty}
-.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.hero .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px 40px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:8px;border:1.5px solid var(--ink);color:var(--ink);font-weight:600;text-decoration:none}
 .btn:hover{background:#eef3f7}
 .btn.main{background:var(--ink);color:#fff}
 .btn.main:hover{background:var(--blue);border-color:var(--blue)}
-.facts dt{font-size:15px;color:var(--soft)}
-.facts dd{font-weight:600;line-height:1.4}
-.facts dd+dt{margin-top:16px}
 
 .work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px 40px}
 .work article:first-child{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:40px;align-items:center}
@@ -81,7 +77,7 @@ footer .ln{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:16px}
 footer .ln a{display:inline-flex;align-items:center;min-height:44px}
 
 @media(max-width:820px){
- .hero .in,.work,.work article:first-child,.duo{grid-template-columns:minmax(0,1fr)}
+ .work,.work article:first-child,.duo{grid-template-columns:minmax(0,1fr)}
  .work article:first-child{gap:20px}
  .job{grid-template-columns:minmax(0,1fr)}
 }
@@ -97,16 +93,8 @@ footer .ln a{display:inline-flex;align-items:center;min-height:44px}
 
 <main id="top">
 <section class="hero"><div class="in">
- <div>
-  <h1>Hongyi Niu</h1>
-  <p class="lead">I'm an electrical engineering student at UC Santa Barbara. I&nbsp;design processors and write the tests that find their bugs.</p>
-  <div class="btns"><a class="btn main" href="https://github.com/VictorNiu2">GitHub</a><a class="btn" href="https://www.linkedin.com/in/hongyi-niu-6949b2326/">LinkedIn</a><a class="btn" href="mailto:hongyi.niu@gmail.com">Email</a></div>
- </div>
- <dl class="facts">
-  <dt>Now</dt><dd>Undergraduate researcher, UCSB ArchLab</dd>
-  <dt>Spring 2027</dt><dd>Incoming research intern, ChipAgents</dd>
-  <dt>Based in</dt><dd>San Diego, California</dd>
- </dl>
+ <h1>Hongyi Niu</h1>
+ <div class="btns"><a class="btn main" href="https://github.com/VictorNiu2">GitHub</a><a class="btn" href="https://www.linkedin.com/in/hongyi-niu-6949b2326/">LinkedIn</a><a class="btn" href="mailto:hongyi.niu@gmail.com">Email</a></div>
 </div></section>
 
 <section id="projects"><div class="in">
